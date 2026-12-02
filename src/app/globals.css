@@ -28,7 +28,18 @@
   --accent-2: #12a38a;
   --highlight: #9a6400;
   --shadow: 0 24px 60px rgb(15 22 32 / 0.12);
-  color-scheme: light;
+  /* "only": tarayıcının koyu modu (Chrome, Samsung Internet) açık temayı zorla karartmasın. */
+  color-scheme: only light;
+}
+
+/*
+ * Samsung Internet gibi tarayıcılar, CSS'te prefers-color-scheme kuralı gördüklerinde sitenin kendi
+ * koyu teması olduğunu anlar ve sayfayı zorla karartmaz. Görünümü değiştirmez; yalnızca bunu bildirir.
+ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+  }
 }
 
 @theme inline {

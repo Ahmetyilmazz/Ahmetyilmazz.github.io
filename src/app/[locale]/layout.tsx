@@ -19,6 +19,8 @@ export function generateStaticParams() {
 
 export const viewport: Viewport = {
   themeColor: "#0d1118",
+  // Sitenin kendi koyu ve açık teması var; tarayıcıların (Chrome, Samsung Internet) zorla karartmasını kapatır.
+  colorScheme: "dark light",
 };
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
