@@ -39,7 +39,7 @@ export const en: Dictionary = {
       company: "Apps I developed for {company}",
     },
     developedFor: "Developed for {company}",
-    categories: { game: "Game", education: "Education", family: "Family", tools: "Tools" },
+    categories: { game: "Game", education: "Education", family: "Family", tools: "Tools", productivity: "Productivity" },
   },
   services: {
     eyebrow: "Services",

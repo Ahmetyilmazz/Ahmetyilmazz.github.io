@@ -31,6 +31,8 @@ I build apps with Flutter that reach mobile, web and desktop from a single codeb
 | [Learn Words in 11 Languages](https://play.google.com/store/apps/details?id=com.ahmetylmzzz.learnWord) | [ORELTEK Tamga](https://play.google.com/store/apps/details?id=com.oreltek.tamga) |
 | [Basic Math: Fun Adventure](https://play.google.com/store/apps/details?id=app.ahmetylmzzz.matematik) | [Peg Solitaire: Brain Puzzle](https://play.google.com/store/apps/details?id=com.oreltek_solo_test) |
 | [Solo Test](https://play.google.com/store/apps/details?id=app.ahmetylmzzz.solo_test) | [Cöcük Böcük: Cockroach Smash](https://play.google.com/store/apps/details?id=com.oreltek.bocekoyunu) |
+| | [Wordlume: English Vocabulary](https://play.google.com/store/apps/details?id=com.oreltek.wordlume) |
+| | [ORELTEK Nusha: Document Scan](https://play.google.com/store/apps/details?id=com.oreltek.nusha) |
 
 ## Selected projects
 

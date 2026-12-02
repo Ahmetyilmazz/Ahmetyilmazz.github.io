@@ -11,6 +11,9 @@ interface PlayAppsProps {
   apps: Dictionary["apps"];
 }
 
+/** Son satırda tek başına kart kalmasın: sayı 4'ün değil de 3'ün katıysa geniş ekranda 3 sütun. */
+const desktopColumns = (count: number) => (count % 4 !== 0 && count % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4");
+
 export default function PlayApps({ locale, apps }: PlayAppsProps) {
   return (
     <Section id={sectionIds.apps} eyebrow={apps.eyebrow} title={apps.title} intro={apps.intro}>
@@ -36,7 +39,7 @@ export default function PlayApps({ locale, apps }: PlayAppsProps) {
                 <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </div>
-            <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <ul className={`grid gap-5 sm:grid-cols-2 ${desktopColumns(group.apps.length)}`}>
               {group.apps.map((app) => (
                 <li key={app.packageId} className="reveal">
                   <AppCard app={app} locale={locale} apps={apps} />

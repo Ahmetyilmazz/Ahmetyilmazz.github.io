@@ -1,7 +1,7 @@
 import { sameInAll, type Localized } from "@/i18n/config";
 import { site } from "./site";
 
-export type AppCategory = "game" | "education" | "family" | "tools";
+export type AppCategory = "game" | "education" | "family" | "tools" | "productivity";
 
 /** Google Play'de yayında olan uygulamalar. Ad ve açıklamalar mağaza sayfasındaki resmi TR/EN metinlerdir. */
 export interface PlayApp {
@@ -107,6 +107,28 @@ const companyApps: PlayApp[] = [
     },
     category: "game",
     icon: sameInAll("/images/apps/cocuk-bocuk.webp"),
+    developedFor: oreltek.name,
+  },
+  {
+    packageId: "com.oreltek.wordlume",
+    name: { tr: "Wordlume: İngilizce Kelime", en: "Wordlume: English Vocabulary" },
+    tagline: {
+      tr: "İngilizce kelime öğren: 5.900+ kelime, sesli kartlar, akıllı tekrar. A1–C2",
+      en: "Learn English vocabulary: 5,900+ words, audio flashcards, smart review. A1–C2",
+    },
+    category: "education",
+    icon: sameInAll("/images/apps/wordlume.webp"),
+    developedFor: oreltek.name,
+  },
+  {
+    packageId: "com.oreltek.nusha",
+    name: { tr: "ORELTEK Nüsha: Belge Tarayıcı", en: "ORELTEK Nusha: Document Scan" },
+    tagline: {
+      tr: "Belge, tahta ve ekran tara; temiz PDF yap. İnternetsiz, hesapsız, reklamsız.",
+      en: "Snap any page, get a clean PDF in seconds. Works offline. No account, no ads.",
+    },
+    category: "productivity",
+    icon: sameInAll("/images/apps/oreltek-nusha.webp"),
     developedFor: oreltek.name,
   },
 ];

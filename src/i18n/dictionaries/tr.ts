@@ -37,7 +37,7 @@ export const tr = {
       company: "{company} için geliştirdiğim uygulamalar",
     },
     developedFor: "{company} için geliştirildi",
-    categories: { game: "Oyun", education: "Eğitim", family: "Aile", tools: "Araçlar" },
+    categories: { game: "Oyun", education: "Eğitim", family: "Aile", tools: "Araçlar", productivity: "Verimlilik" },
   },
   services: {
     eyebrow: "Hizmetler",
